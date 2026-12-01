@@ -15,6 +15,10 @@
       "tools": {
         "display": "none",
         "log": true
+      },
+      "vcs": {
+        "display": "none",
+        "log": true
       }
     }
   },
