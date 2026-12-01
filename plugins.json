@@ -1,4 +1,16 @@
 {
+  "6e3e752f-ba85-4657-b362-ae114a64b5a8": {
+    "aritti.dotenv": ".env files",
+    "aritti.spring-boot": "Spring Boot Tools",
+    "boenkkk.monokai-flat-fancy": "Monokai Flat Fancy Theme",
+    "brunornasc.kafka": "Kafka",
+    "fage.android-tools": "Android Tools",
+    "ffgenius.one-dark-pro-theme": "One Dark Pro",
+    "lanfunoe.dark-plus": "VSCode Theme",
+    "longafter.islands-darcula": "Islands Darcula",
+    "mrboombastic.night-owl": "Night Owl",
+    "zaojiaoci.cargo-guard": "Cargo Guard"
+  },
   "f4192d71-606f-40cd-b194-f9c2baff0a9e": {
     "alivop.devtoolbox": "Developer Toolbox",
     "aritti.ignore": ".ignore",
