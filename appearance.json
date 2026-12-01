@@ -1,0 +1,22 @@
+{
+  "appearance": {
+    "accent": "#955ae0",
+    "locale": "zh",
+    "mainToolbar": {
+      "center": [],
+      "hidden": [],
+      "left": [
+        "project",
+        "vcs.branch",
+        "action:navigate.back",
+        "action:navigate.forward"
+      ],
+      "right": [
+        "build.project",
+        "run.widget",
+        "action:navigate.searchEverywhere"
+      ]
+    },
+    "theme": "dark"
+  }
+}

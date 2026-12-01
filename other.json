@@ -1,0 +1,26 @@
+{
+  "general": {
+    "confirmExit": false
+  },
+  "notifications": {
+    "groups": {
+      "plugins": {
+        "display": "none",
+        "log": true
+      },
+      "system": {
+        "display": "none",
+        "log": true
+      },
+      "tools": {
+        "display": "none",
+        "log": true
+      }
+    }
+  },
+  "vcs": {
+    "confirmation": {
+      "onDelete": "never"
+    }
+  }
+}
