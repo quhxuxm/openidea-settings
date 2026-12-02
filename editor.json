@@ -1,5 +1,10 @@
 {
+  "actionsOnSave": {
+    "cleanup": true,
+    "optimizeImports": true
+  },
   "editor": {
-    "fontSize": 16
+    "fontSize": 16,
+    "formatOnSave": true
   }
 }
