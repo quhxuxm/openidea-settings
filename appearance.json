@@ -17,6 +17,6 @@
         "action:navigate.searchEverywhere"
       ]
     },
-    "theme": "plugin:fforfachriza.github-theme/github-dark"
+    "theme": "plugin:fforfachriza.github-theme/github-light"
   }
 }
