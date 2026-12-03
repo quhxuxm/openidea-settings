@@ -1,6 +1,7 @@
 {
   "general": {
-    "confirmExit": false
+    "confirmExit": false,
+    "updateSource": "github"
   },
   "notifications": {
     "groups": {
