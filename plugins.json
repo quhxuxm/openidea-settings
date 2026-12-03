@@ -27,6 +27,7 @@
   },
   "f4192d71-606f-40cd-b194-f9c2baff0a9e": {
     "alivop.devtoolbox": "Developer Toolbox",
+    "aritti.dotenv": ".env files",
     "aritti.ignore": ".ignore",
     "aritti.spring-beans": "Spring Beans Navigator",
     "aritti.spring-boot": "Spring Boot Tools",
@@ -41,7 +42,10 @@
     "aritti.spring-ws": "Spring Web Services Tools",
     "boenkkk.monokai-flat-fancy": "Monokai Flat Fancy Theme",
     "fage.android-tools": "Android Tools",
+    "fforfachriza.github-theme": "GitHub Theme",
     "huanglininn.nebula-aura": "Nebula Aura Theme",
-    "jaw52.catppuccin-theme": "Catppuccin Theme"
+    "jaw52.catppuccin-theme": "Catppuccin Theme",
+    "jiusi.statistic": "Statistic 代码统计",
+    "mi.ayu": "Ayu"
   }
 }
