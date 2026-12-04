@@ -17,6 +17,6 @@
         "action:navigate.searchEverywhere"
       ]
     },
-    "theme": "plugin:myrrr.atom-one-themes/atom-one-light"
+    "theme": "light"
   }
 }
