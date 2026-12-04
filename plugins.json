@@ -41,13 +41,18 @@
     "aritti.spring-web": "Spring Endpoints Tools",
     "aritti.spring-ws": "Spring Web Services Tools",
     "boenkkk.monokai-flat-fancy": "Monokai Flat Fancy Theme",
+    "brunornasc.kafka": "Kafka",
     "fage.android-tools": "Android Tools",
     "ffgenius.one-dark-pro-theme": "One Dark Pro",
     "fforfachriza.github-theme": "GitHub Theme",
     "huanglininn.nebula-aura": "Nebula Aura Theme",
     "jaw52.catppuccin-theme": "Catppuccin Theme",
     "jiusi.statistic": "Statistic 代码统计",
+    "lanfunoe.dark-plus": "VSCode Theme",
+    "longafter.islands-darcula": "Islands Darcula",
     "mi.ayu": "Ayu",
-    "myrrr.atom-one-themes": "Atom One Themes"
+    "mrboombastic.night-owl": "Night Owl",
+    "myrrr.atom-one-themes": "Atom One Themes",
+    "zaojiaoci.cargo-guard": "Cargo Guard"
   }
 }
