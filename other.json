@@ -1,4 +1,7 @@
 {
+  "agents": {
+    "confirmTerminateOnClose": false
+  },
   "general": {
     "confirmExit": false,
     "updateSource": "github"
