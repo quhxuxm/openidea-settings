@@ -12,6 +12,10 @@
         "display": "none",
         "log": true
       },
+      "run": {
+        "display": "none",
+        "log": true
+      },
       "system": {
         "display": "none",
         "log": true
