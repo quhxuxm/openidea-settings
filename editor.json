@@ -1,7 +1,8 @@
 {
   "actionsOnSave": {
     "cleanup": true,
-    "optimizeImports": true
+    "optimizeImports": true,
+    "rearrange": true
   },
   "editor": {
     "fontSize": 18,
